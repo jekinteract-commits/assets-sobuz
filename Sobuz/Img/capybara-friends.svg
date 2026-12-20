@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-label="Dua capybara duduk di sisi kiri dan kanan">
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2="0.18" y2="1">
+      <stop offset="0" stop-color="#D8A46E"/><stop offset="0.55" stop-color="#B57B46"/><stop offset="1" stop-color="#8B5730"/>
+    </linearGradient>
+    <linearGradient id="headFur" x1="0" y1="0" x2="0.12" y2="1">
+      <stop offset="0" stop-color="#E0AE79"/><stop offset="0.6" stop-color="#BE8550"/><stop offset="1" stop-color="#966237"/>
+    </linearGradient>
+    <linearGradient id="muzzle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6DBB4"/><stop offset="1" stop-color="#DFB682"/>
+    </linearGradient>
+    <linearGradient id="paw" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C68A52"/><stop offset="1" stop-color="#9C6537"/>
+    </linearGradient>
+
+    <!-- Capybara: kepala lebar kotak, moncong tumpul, telinga kecil, tubuh bulat, kaki pendek, tanpa ekor -->
+    <g id="capy">
+      <!-- kaki belakang -->
+      <ellipse cx="74" cy="314" rx="40" ry="19" fill="#8B5730" stroke="#543016" stroke-width="7"/>
+      <ellipse cx="226" cy="314" rx="40" ry="19" fill="#8B5730" stroke="#543016" stroke-width="7"/>
+      <path d="M60 316 q10 -8 20 0 M212 316 q10 -8 20 0" fill="none" stroke="#6E4022" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- tubuh -->
+      <ellipse cx="150" cy="236" rx="112" ry="98" fill="url(#fur)" stroke="#543016" stroke-width="9"/>
+      <ellipse cx="150" cy="266" rx="78" ry="62" fill="#EBCDA2" opacity="0.42"/>
+      <path d="M62 220 q22 -18 42 -10 M78 270 q18 -12 34 -6 M214 216 q-16 -14 -34 -8 M196 280 q-14 -8 -26 -4"
+            fill="none" stroke="#7B4A28" stroke-width="5" opacity="0.4" stroke-linecap="round"/>
+
+      <!-- telinga kecil -->
+      <ellipse cx="76" cy="62" rx="19" ry="16" fill="#A66B3C" stroke="#543016" stroke-width="7"/>
+      <ellipse cx="224" cy="62" rx="19" ry="16" fill="#A66B3C" stroke="#543016" stroke-width="7"/>
+      <ellipse cx="76" cy="62" rx="8" ry="7" fill="#D7A08A"/>
+      <ellipse cx="224" cy="62" rx="8" ry="7" fill="#D7A08A"/>
+
+      <!-- kepala kotak membulat -->
+      <path d="M72 62 Q150 40 228 62 Q250 74 248 112 L246 158 Q244 196 206 204 Q150 216 94 204 Q56 196 54 158 L52 112 Q50 74 72 62 Z"
+            fill="url(#headFur)" stroke="#543016" stroke-width="9" stroke-linejoin="round"/>
+      <path d="M78 86 Q92 62 132 56" fill="none" stroke="#F6D6AA" stroke-width="8" opacity="0.35" stroke-linecap="round"/>
+
+      <!-- mata kecil di sisi kepala -->
+      <path d="M92 100 Q106 94 120 100 M180 100 Q194 94 208 100" fill="none" stroke="#6E4022" stroke-width="5" stroke-linecap="round"/>
+      <ellipse cx="106" cy="120" rx="11" ry="13" fill="#2E1B0E"/>
+      <ellipse cx="194" cy="120" rx="11" ry="13" fill="#2E1B0E"/>
+      <circle cx="102" cy="116" r="4" fill="#FFFFFF"/>
+      <circle cx="190" cy="116" r="4" fill="#FFFFFF"/>
+      <ellipse cx="74" cy="158" rx="16" ry="9" fill="#D98B7C" opacity="0.45"/>
+      <ellipse cx="226" cy="158" rx="16" ry="9" fill="#D98B7C" opacity="0.45"/>
+
+      <!-- moncong tumpul besar -->
+      <rect x="84" y="140" width="132" height="74" rx="36" fill="url(#muzzle)" stroke="#7E4E2A" stroke-width="6"/>
+      <ellipse cx="150" cy="158" rx="26" ry="16" fill="#4A2A16"/>
+      <ellipse cx="140" cy="157" rx="4" ry="3" fill="#7C533A" opacity="0.85"/>
+      <ellipse cx="160" cy="157" rx="4" ry="3" fill="#7C533A" opacity="0.85"/>
+      <path d="M150 174 L150 190 M150 190 Q132 202 118 190 M150 190 Q168 202 182 190"
+            fill="none" stroke="#6E4022" stroke-width="5" stroke-linecap="round"/>
+      <g fill="#9A6A44" opacity="0.8">
+        <circle cx="104" cy="168" r="2.6"/><circle cx="112" cy="178" r="2.6"/><circle cx="106" cy="188" r="2.6"/>
+        <circle cx="196" cy="168" r="2.6"/><circle cx="188" cy="178" r="2.6"/><circle cx="194" cy="188" r="2.6"/>
+      </g>
+
+      <!-- kaki depan yang menempel di tepi papan -->
+      <ellipse cx="100" cy="302" rx="30" ry="23" fill="url(#paw)" stroke="#543016" stroke-width="7" transform="rotate(-10 100 302)"/>
+      <ellipse cx="200" cy="302" rx="30" ry="23" fill="url(#paw)" stroke="#543016" stroke-width="7" transform="rotate(10 200 302)"/>
+      <path d="M90 318 q8 -7 16 0 M194 318 q8 -7 16 0" fill="none" stroke="#6E4022" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <use href="#capy" xlink:href="#capy" transform="translate(18 96)"/>
+  <use href="#capy" xlink:href="#capy" transform="translate(1182 96) scale(-1 1)"/>
+</svg>
