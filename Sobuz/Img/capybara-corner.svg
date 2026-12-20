@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260" role="img" aria-label="Ilustrasi original seekor capybara kawaii profil">
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2="0.18" y2="1">
+      <stop offset="0" stop-color="#D6A06B"/><stop offset="0.55" stop-color="#B47A45"/><stop offset="1" stop-color="#8A562F"/>
+    </linearGradient>
+    <linearGradient id="headFur" x1="0" y1="0" x2="0.12" y2="1">
+      <stop offset="0" stop-color="#DFAE7A"/><stop offset="0.6" stop-color="#BD8450"/><stop offset="1" stop-color="#956137"/>
+    </linearGradient>
+    <linearGradient id="snoutFur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3D5AC"/><stop offset="1" stop-color="#DCB181"/>
+    </linearGradient>
+    <linearGradient id="pawFur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C58850"/><stop offset="1" stop-color="#996334"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="172" cy="240" rx="112" ry="10" fill="#3A2110" opacity="0.12"/>
+
+  <!-- kaki belakang -->
+  <ellipse cx="252" cy="226" rx="28" ry="13" fill="#8A562F" stroke="#543016" stroke-width="5"/>
+  <path d="M242 228 q8 -6 16 0" fill="none" stroke="#6E4022" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- tubuh bulat panjang -->
+  <path d="M62 168 Q54 122 110 114 Q200 104 258 138 Q286 164 272 206 Q232 232 118 226 Q68 218 62 168 Z"
+        fill="url(#fur)" stroke="#543016" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M104 148 q20 -12 36 -6 M136 182 q20 -10 36 -4 M222 146 q-12 -8 -24 -4"
+        fill="none" stroke="#7B4A28" stroke-width="4" opacity="0.38" stroke-linecap="round"/>
+
+  <!-- telinga kecil -->
+  <ellipse cx="228" cy="80" rx="12" ry="10" fill="#A56C3D" stroke="#543016" stroke-width="5"/>
+  <ellipse cx="228" cy="80" rx="5" ry="4" fill="#D7A08A"/>
+  <path d="M166 96 q4 -10 11 -11 q-1 7 4 11 Z" fill="#C58B55" stroke="#543016" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- kepala panjang persegi: ciri capybara, bukan kepala bulat beruang -->
+  <path d="M244 118 Q244 96 216 94 L120 98 Q90 100 88 126 L86 158 Q88 182 120 184 L216 188 Q244 188 244 162 Z"
+        fill="url(#headFur)" stroke="#543016" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- moncong kotak tumpul -->
+  <path d="M98 124 L98 158 Q98 170 112 172 L134 174 Q148 174 148 158 L148 128 Q148 118 134 118 L112 118 Q98 118 98 124 Z"
+        fill="url(#snoutFur)" stroke="#7E4E2A" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="106" cy="160" rx="10" ry="5" fill="#D98B7C" opacity="0.45"/>
+  <ellipse cx="102" cy="130" rx="9" ry="7" fill="#3E2413"/>
+  <ellipse cx="100" cy="129" rx="3" ry="2" fill="#75503A" opacity="0.9"/>
+  <path d="M104 152 Q120 162 136 154" fill="none" stroke="#6E4022" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#9A6A44" opacity="0.75">
+    <circle cx="116" cy="140" r="2"/><circle cx="124" cy="148" r="2"/><circle cx="118" cy="156" r="2"/>
+  </g>
+
+  <!-- mata kecil di sisi atas kepala -->
+  <path d="M182 116 Q192 112 202 116" fill="none" stroke="#6E4022" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="192" cy="130" rx="7" ry="9" fill="#2E1B0E"/>
+  <circle cx="189" cy="127" r="3" fill="#FFFFFF"/>
+  <path d="M212 146 q8 -6 16 -3 M216 160 q8 -5 14 -2" fill="none" stroke="#7B4A28" stroke-width="3" opacity="0.5" stroke-linecap="round"/>
+
+  <!-- kaki depan -->
+  <ellipse cx="158" cy="216" rx="24" ry="14" fill="url(#pawFur)" stroke="#543016" stroke-width="5" transform="rotate(-8 158 216)"/>
+  <ellipse cx="222" cy="220" rx="21" ry="13" fill="url(#pawFur)" stroke="#543016" stroke-width="5" transform="rotate(7 222 220)"/>
+  <path d="M150 226 q7 -6 14 0 M216 229 q7 -6 14 0" fill="none" stroke="#6E4022" stroke-width="3" stroke-linecap="round"/>
+</svg>
