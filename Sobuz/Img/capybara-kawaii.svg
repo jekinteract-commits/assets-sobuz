@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 280" width="300" height="280" role="img" aria-label="Ilustrasi original capybara kawaii menghadap depan">
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0" stop-color="#DCA970"/><stop offset="0.55" stop-color="#BC814C"/><stop offset="1" stop-color="#8D5A31"/>
+    </linearGradient>
+    <linearGradient id="headFur" x1="0" y1="0" x2="0.1" y2="1">
+      <stop offset="0" stop-color="#E6B57F"/><stop offset="0.6" stop-color="#C68D57"/><stop offset="1" stop-color="#9A6338"/>
+    </linearGradient>
+    <linearGradient id="muzzle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8DFB9"/><stop offset="1" stop-color="#E1BA8C"/>
+    </linearGradient>
+    <linearGradient id="paw" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C98D55"/><stop offset="1" stop-color="#9A6436"/>
+    </linearGradient>
+  </defs>
+
+  <!-- bayangan -->
+  <ellipse cx="150" cy="260" rx="98" ry="9" fill="#3A2110" opacity="0.12"/>
+
+  <!-- tubuh pendek bulat -->
+  <path d="M70 196 Q60 158 108 148 Q192 136 242 164 Q264 194 246 232 Q196 254 108 248 Q78 238 70 196 Z"
+        fill="url(#fur)" stroke="#543016" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M96 190 q18 -10 32 -4 M176 186 q18 -8 30 -2" fill="none" stroke="#7B4A28" stroke-width="4" opacity="0.35" stroke-linecap="round"/>
+
+  <!-- kaki kecil -->
+  <ellipse cx="106" cy="244" rx="23" ry="12" fill="url(#paw)" stroke="#543016" stroke-width="5"/>
+  <ellipse cx="194" cy="244" rx="23" ry="12" fill="url(#paw)" stroke="#543016" stroke-width="5"/>
+  <path d="M98 248 q7 -6 14 0 M186 248 q7 -6 14 0" fill="none" stroke="#6E4022" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- telinga kecil di dua sisi -->
+  <ellipse cx="86" cy="56" rx="17" ry="14" fill="#A96F40" stroke="#543016" stroke-width="5"/>
+  <ellipse cx="214" cy="56" rx="17" ry="14" fill="#A96F40" stroke="#543016" stroke-width="5"/>
+  <ellipse cx="86" cy="56" rx="7" ry="6" fill="#DCA48D"/>
+  <ellipse cx="214" cy="56" rx="7" ry="6" fill="#DCA48D"/>
+
+  <!-- kepala lebar persegi, bukan bulat beruang -->
+  <path d="M62 82 Q62 52 96 48 Q150 40 204 48 Q238 52 238 82 L238 146 Q238 176 204 184 Q150 194 96 184 Q62 176 62 146 Z"
+        fill="url(#headFur)" stroke="#543016" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M78 82 Q88 62 118 58" fill="none" stroke="#F7D6AA" stroke-width="7" opacity="0.35" stroke-linecap="round"/>
+
+  <!-- jambul kecil -->
+  <path d="M142 48 q4 -12 12 -14 q0 9 6 14 Z" fill="#C98D55" stroke="#543016" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- mata kecil kawaii -->
+  <path d="M96 100 Q112 94 128 100 M172 100 Q188 94 204 100" fill="none" stroke="#6E4022" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="112" cy="116" rx="9" ry="11" fill="#2E1B0E"/>
+  <ellipse cx="188" cy="116" rx="9" ry="11" fill="#2E1B0E"/>
+  <circle cx="109" cy="113" r="3.5" fill="#FFFFFF"/>
+  <circle cx="185" cy="113" r="3.5" fill="#FFFFFF"/>
+  <circle cx="116" cy="121" r="1.6" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="192" cy="121" r="1.6" fill="#FFFFFF" opacity="0.8"/>
+
+  <!-- moncong kotak tumpul khas capybara -->
+  <rect x="92" y="132" width="116" height="72" rx="34" fill="url(#muzzle)" stroke="#7E4E2A" stroke-width="5"/>
+  <ellipse cx="150" cy="151" rx="23" ry="15" fill="#4A2A16"/>
+  <ellipse cx="141" cy="149" rx="4" ry="3" fill="#7B5238" opacity="0.9"/>
+  <ellipse cx="159" cy="149" rx="4" ry="3" fill="#7B5238" opacity="0.9"/>
+  <path d="M150 166 L150 180 M150 180 Q134 192 122 180 M150 180 Q166 192 178 180"
+        fill="none" stroke="#6E4022" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#9A6A44" opacity="0.75">
+    <circle cx="108" cy="158" r="2.3"/><circle cx="116" cy="168" r="2.3"/><circle cx="110" cy="178" r="2.3"/>
+    <circle cx="192" cy="158" r="2.3"/><circle cx="184" cy="168" r="2.3"/><circle cx="190" cy="178" r="2.3"/>
+  </g>
+
+  <!-- pipi merah -->
+  <ellipse cx="78" cy="168" rx="15" ry="8" fill="#E79080" opacity="0.5"/>
+  <ellipse cx="222" cy="168" rx="15" ry="8" fill="#E79080" opacity="0.5"/>
+</svg>
