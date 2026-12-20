@@ -71,8 +71,8 @@
   </defs>
 
   <!-- bayangan tanah -->
-  <ellipse cx="238" cy="438" rx="158" ry="26" fill="#3A2110" opacity="0.16"/>
-  <ellipse cx="972" cy="452" rx="138" ry="22" fill="#3A2110" opacity="0.14"/>
+  <ellipse cx="208" cy="438" rx="158" ry="26" fill="#3A2110" opacity="0.16"/>
+  <ellipse cx="1032" cy="452" rx="138" ry="22" fill="#3A2110" opacity="0.14"/>
 
   <!-- tumbuhan sudut kiri -->
   <g stroke="#4C8239" stroke-width="5" stroke-linecap="round">
@@ -103,9 +103,9 @@
   </g>
 
   <!-- karakter utama (jeruk di kepala) -->
-  <use href="#capy" xlink:href="#capy" transform="translate(60 150)"/>
+  <use href="#capy" xlink:href="#capy" transform="translate(30 150)"/>
   <!-- jeruk di kepala capybara utama -->
-  <g transform="translate(275 186)">
+  <g transform="translate(245 186)">
     <circle r="35" fill="url(#orange)" stroke="#C96A12" stroke-width="6"/>
     <circle r="25" fill="#FFE3A3"/>
     <path d="M0 0 L0 -25 M0 0 L18 -18 M0 0 L25 0 M0 0 L18 18 M0 0 L0 25 M0 0 L-18 18 M0 0 L-25 0 M0 0 L-18 -18" stroke="#FFB743" stroke-width="4" stroke-linecap="round"/>
@@ -114,7 +114,7 @@
     <path d="M-20 -22 Q-10 -32 2 -30" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.6" stroke-linecap="round"/>
   </g>
   <!-- wortel di depan capybara utama -->
-  <g transform="translate(352 372) rotate(24)">
+  <g transform="translate(322 372) rotate(24)">
     <path d="M0 0 Q-10 44 0 84 Q10 44 0 0 Z" fill="url(#carrot)" stroke="#A84F10" stroke-width="6" stroke-linejoin="round"/>
     <path d="M-6 20 L6 24 M-7 38 L7 42 M-6 56 L6 60" stroke="#C06313" stroke-width="4" stroke-linecap="round"/>
     <path d="M0 0 Q-30 -22 -38 -50 Q-12 -42 0 -8 Z" fill="url(#leaf)" stroke="#4C8239" stroke-width="5"/>
@@ -123,9 +123,9 @@
   </g>
 
   <!-- karakter kedua (ayam kecil di kepala) -->
-  <use href="#capy" xlink:href="#capy" transform="translate(846 176) scale(0.9)"/>
+  <use href="#capy" xlink:href="#capy" transform="translate(940 176) scale(0.9)"/>
   <!-- anak ayam -->
-  <g transform="translate(981 204)">
+  <g transform="translate(1075 204)">
     <ellipse cx="0" cy="30" rx="34" ry="30" fill="url(#chick)" stroke="#C99A1E" stroke-width="6"/>
     <circle cx="0" cy="0" r="27" fill="#FFE77A" stroke="#C99A1E" stroke-width="6"/>
     <path d="M-4 -26 Q-10 -42 2 -44 Q-2 -34 6 -30" fill="#FFE77A" stroke="#C99A1E" stroke-width="5"/>
