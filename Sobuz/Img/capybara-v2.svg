@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-label="Capybara kawaii original sedang memeluk buah jeruk">
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0" stop-color="#DCA970"/><stop offset="0.55" stop-color="#BC814C"/><stop offset="1" stop-color="#8D5A31"/>
+    </linearGradient>
+    <linearGradient id="headFur" x1="0" y1="0" x2="0.1" y2="1">
+      <stop offset="0" stop-color="#E6B57F"/><stop offset="0.6" stop-color="#C68D57"/><stop offset="1" stop-color="#9A6338"/>
+    </linearGradient>
+    <linearGradient id="muzzle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8DFB9"/><stop offset="1" stop-color="#E1BA8C"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD36E"/><stop offset="0.5" stop-color="#FFA930"/><stop offset="1" stop-color="#F28218"/>
+    </linearGradient>
+    <linearGradient id="paw" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C98D55"/><stop offset="1" stop-color="#9A6436"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A8DE72"/><stop offset="1" stop-color="#5FA048"/>
+    </linearGradient>
+  </defs>
+
+  <!-- kaki -->
+  <ellipse cx="164" cy="542" rx="48" ry="23" fill="#8D5A31" stroke="#543016" stroke-width="7"/>
+  <ellipse cx="316" cy="542" rx="48" ry="23" fill="#8D5A31" stroke="#543016" stroke-width="7"/>
+  <path d="M150 546 q10 -8 20 0 M302 546 q10 -8 20 0" fill="none" stroke="#6E4022" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- tubuh bulat -->
+  <ellipse cx="240" cy="430" rx="155" ry="132" fill="url(#fur)" stroke="#543016" stroke-width="8"/>
+  <ellipse cx="240" cy="462" rx="110" ry="88" fill="#EBCDA2" opacity="0.35"/>
+  <path d="M118 410 q26 -18 50 -10 M140 470 q24 -14 44 -8 M338 400 q-22 -14 -44 -8 M330 486 q-20 -10 -38 -6"
+        fill="none" stroke="#7B4A28" stroke-width="5" opacity="0.38" stroke-linecap="round"/>
+
+  <!-- telinga kecil -->
+  <ellipse cx="150" cy="172" rx="26" ry="22" fill="#A96F40" stroke="#543016" stroke-width="7"/>
+  <ellipse cx="330" cy="172" rx="26" ry="22" fill="#A96F40" stroke="#543016" stroke-width="7"/>
+  <ellipse cx="150" cy="172" rx="10" ry="9" fill="#DCA48D"/>
+  <ellipse cx="330" cy="172" rx="10" ry="9" fill="#DCA48D"/>
+
+  <!-- kepala lebar persegi -->
+  <path d="M120 172 Q120 134 165 128 Q240 118 315 128 Q360 134 360 172 L360 278 Q360 318 315 326 Q240 338 165 326 Q120 318 120 278 Z"
+        fill="url(#headFur)" stroke="#543016" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M140 188 Q154 158 196 152" fill="none" stroke="#F7D6AA" stroke-width="8" opacity="0.35" stroke-linecap="round"/>
+
+  <!-- mata kawaii -->
+  <path d="M174 210 Q196 202 218 210 M262 210 Q284 202 306 210" fill="none" stroke="#6E4022" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="196" cy="234" rx="11" ry="13" fill="#2E1B0E"/>
+  <ellipse cx="284" cy="234" rx="11" ry="13" fill="#2E1B0E"/>
+  <circle cx="192" cy="230" r="4" fill="#FFFFFF"/>
+  <circle cx="280" cy="230" r="4" fill="#FFFFFF"/>
+  <circle cx="201" cy="240" r="2" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="289" cy="240" r="2" fill="#FFFFFF" opacity="0.8"/>
+
+  <!-- moncong kotak -->
+  <rect x="168" y="256" width="144" height="84" rx="40" fill="url(#muzzle)" stroke="#7E4E2A" stroke-width="5"/>
+  <ellipse cx="240" cy="280" rx="22" ry="14" fill="#4A2A16"/>
+  <ellipse cx="231" cy="278" rx="4" ry="3" fill="#7B5238" opacity="0.9"/>
+  <ellipse cx="249" cy="278" rx="4" ry="3" fill="#7B5238" opacity="0.9"/>
+  <path d="M240 296 L240 312 M240 312 Q224 324 212 312 M240 312 Q256 324 268 312"
+        fill="none" stroke="#6E4022" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#9A6A44" opacity="0.75">
+    <circle cx="194" cy="288" r="2.3"/><circle cx="202" cy="298" r="2.3"/><circle cx="196" cy="308" r="2.3"/>
+    <circle cx="286" cy="288" r="2.3"/><circle cx="278" cy="298" r="2.3"/><circle cx="284" cy="308" r="2.3"/>
+  </g>
+  <ellipse cx="132" cy="292" rx="16" ry="9" fill="#E79080" opacity="0.5"/>
+  <ellipse cx="348" cy="292" rx="16" ry="9" fill="#E79080" opacity="0.5"/>
+
+  <!-- jeruk yang dipeluk -->
+  <circle cx="240" cy="420" r="66" fill="url(#orange)" stroke="#C96A12" stroke-width="6"/>
+  <path d="M240 420 L240 356 M240 420 L300 392 M240 420 L300 448 M240 420 L240 484 M240 420 L180 448 M240 420 L180 392"
+        fill="none" stroke="#FFD98A" stroke-width="5" opacity="0.7" stroke-linecap="round"/>
+  <circle cx="240" cy="420" r="18" fill="#FFE3A3" opacity="0.9"/>
+  <path d="M240 354 Q256 330 282 336 Q272 360 240 360 Z" fill="url(#leaf)" stroke="#4C8239" stroke-width="5"/>
+  <path d="M240 354 Q258 342 282 336" fill="none" stroke="#4C8239" stroke-width="3"/>
+
+  <!-- kaki depan memeluk jeruk -->
+  <ellipse cx="158" cy="420" rx="40" ry="34" fill="url(#paw)" stroke="#543016" stroke-width="7" transform="rotate(-18 158 420)"/>
+  <ellipse cx="322" cy="420" rx="40" ry="34" fill="url(#paw)" stroke="#543016" stroke-width="7" transform="rotate(18 322 420)"/>
+  <path d="M146 440 q8 -8 16 0 M314 440 q8 -8 16 0" fill="none" stroke="#6E4022" stroke-width="4" stroke-linecap="round"/>
+</svg>
