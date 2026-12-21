@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 280" width="300" height="280" role="img" aria-label="Ilustrasi original kepala capybara dengan jeruk di atasnya">
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2="0.12" y2="1">
+      <stop offset="0" stop-color="#C99460"/><stop offset="0.55" stop-color="#A97142"/><stop offset="1" stop-color="#7E4E2A"/>
+    </linearGradient>
+    <linearGradient id="headFur" x1="0" y1="0" x2="0.1" y2="1">
+      <stop offset="0" stop-color="#D2A06C"/><stop offset="0.6" stop-color="#B07C4C"/><stop offset="1" stop-color="#84552F"/>
+    </linearGradient>
+    <linearGradient id="muzzle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0D3A8"/><stop offset="1" stop-color="#D9AF7E"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD36E"/><stop offset="0.5" stop-color="#FFA930"/><stop offset="1" stop-color="#F28218"/>
+    </linearGradient>
+    <linearGradient id="paw" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BC8450"/><stop offset="1" stop-color="#8D5A31"/>
+    </linearGradient>
+  </defs>
+
+  <!-- jeruk di kepala (cirikhas capybara) -->
+  <circle cx="150" cy="42" r="22" fill="url(#orange)" stroke="#C96A12" stroke-width="4"/>
+  <path d="M150 42 L150 22 M150 42 L168 32 M150 42 L170 52 M150 42 L150 62 M150 42 L130 52 M150 42 L132 32"
+        fill="none" stroke="#FFD98A" stroke-width="3" opacity="0.8" stroke-linecap="round"/>
+  <path d="M150 20 q6 -10 14 -8 q-3 8 -10 9 Z" fill="#79B85E" stroke="#4C8239" stroke-width="3"/>
+
+  <!-- badan di bawah kepala -->
+  <path d="M78 188 Q70 228 110 244 Q150 256 190 244 Q230 228 222 188 Z"
+        fill="url(#fur)" stroke="#4A2A16" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M96 210 q16 -10 30 -5 M184 208 q-14 -8 -26 -4" fill="none" stroke="#6E4022" stroke-width="4" opacity="0.4" stroke-linecap="round"/>
+
+  <!-- telinga kecil -->
+  <ellipse cx="86" cy="60" rx="12" ry="10" fill="#A97142" stroke="#4A2A16" stroke-width="5"/>
+  <ellipse cx="214" cy="60" rx="12" ry="10" fill="#A97142" stroke="#4A2A16" stroke-width="5"/>
+  <ellipse cx="86" cy="60" rx="5" ry="4" fill="#DCA48D"/>
+  <ellipse cx="214" cy="60" rx="5" ry="4" fill="#DCA48D"/>
+
+  <!-- kepala lebar persegi, bukan bulat beruang -->
+  <path d="M60 88 Q60 58 96 54 Q150 46 204 54 Q240 58 240 88 L240 158 Q240 186 204 194 Q150 204 96 194 Q60 186 60 158 Z"
+        fill="url(#headFur)" stroke="#4A2A16" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M76 96 Q88 72 120 66" fill="none" stroke="#F3CE9E" stroke-width="6" opacity="0.35" stroke-linecap="round"/>
+
+  <!-- mata kecil di sisi atas -->
+  <path d="M94 100 Q110 95 126 100 M174 100 Q190 95 206 100" fill="none" stroke="#6E4022" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="110" cy="112" rx="8" ry="10" fill="#2E1B0E"/>
+  <ellipse cx="190" cy="112" rx="8" ry="10" fill="#2E1B0E"/>
+  <circle cx="107" cy="109" r="3" fill="#FFFFFF"/>
+  <circle cx="187" cy="109" r="3" fill="#FFFFFF"/>
+
+  <!-- moncong persegi besar khas capybara -->
+  <rect x="92" y="128" width="116" height="70" rx="26" fill="url(#muzzle)" stroke="#7E4E2A" stroke-width="5"/>
+  <ellipse cx="150" cy="146" rx="17" ry="11" fill="#3E2413"/>
+  <ellipse cx="144" cy="145" rx="3.5" ry="2.5" fill="#75503A" opacity="0.9"/>
+  <ellipse cx="156" cy="145" rx="3.5" ry="2.5" fill="#75503A" opacity="0.9"/>
+  <path d="M150 158 L150 174 M150 174 Q136 184 126 174 M150 174 Q164 184 174 174"
+        fill="none" stroke="#6E4022" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#9A6A44" opacity="0.75">
+    <circle cx="110" cy="156" r="2.2"/><circle cx="118" cy="164" r="2.2"/><circle cx="112" cy="172" r="2.2"/>
+    <circle cx="190" cy="156" r="2.2"/><circle cx="182" cy="164" r="2.2"/><circle cx="188" cy="172" r="2.2"/>
+  </g>
+  <ellipse cx="76" cy="164" rx="13" ry="7" fill="#D98B7C" opacity="0.45"/>
+  <ellipse cx="224" cy="164" rx="13" ry="7" fill="#D98B7C" opacity="0.45"/>
+
+  <!-- kaki depan di tepi papan -->
+  <ellipse cx="108" cy="240" rx="23" ry="13" fill="url(#paw)" stroke="#4A2A16" stroke-width="5"/>
+  <ellipse cx="192" cy="240" rx="23" ry="13" fill="url(#paw)" stroke="#4A2A16" stroke-width="5"/>
+  <path d="M101 244 q7 -6 14 0 M185 244 q7 -6 14 0" fill="none" stroke="#6E4022" stroke-width="3" stroke-linecap="round"/>
+</svg>
